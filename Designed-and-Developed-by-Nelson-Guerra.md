@@ -1,0 +1,1 @@
+This weather website is for showing skills in using APIs to retrieve information and skills in javascript.
